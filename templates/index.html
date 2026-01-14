@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Room</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body { background: #222; color: white; display: flex; align-items: center; justify-content: center; height: 100vh; }
+        .card { background: #333; border: none; padding: 20px; width: 350px; }
+    </style>
+</head>
+<body>
+    <div class="card shadow-lg">
+        <h3 class="text-center mb-4">Join Meeting</h3>
+        <form action="/" method="POST">
+            <div class="form-group">
+                <label>Display Name</label>
+                <input type="text" name="display_name" class="form-control" required placeholder="Enter your name">
+            </div>
+            <div class="form-group">
+                <label>Room ID</label>
+                <input type="text" name="room_id" class="form-control" required placeholder="Room Name">
+            </div>
+            <div class="form-group">
+                <label>Mute Options</label>
+                <select name="mute_audio" class="form-control mb-2">
+                    <option value="0">Audio On</option>
+                    <option value="1">Audio Off</option>
+                </select>
+                <select name="mute_video" class="form-control">
+                    <option value="0">Video On</option>
+                    <option value="1">Video Off</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Join</button>
+        </form>
+    </div>
+</body>
+</html>
